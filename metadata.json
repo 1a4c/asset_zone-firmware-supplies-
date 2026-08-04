@@ -1,0 +1,6 @@
+{
+  "name": "智慧資產韌體平行核心模擬器",
+  "description": "MOSFET功率時脈觸發Linux平行核心、Chebyshev濾波器重置、三槽反向優先佇列、AR區域矩形視窗漏電/漏訊檢驗、CPU Socket浮點分派與Black-Scholes Gamma風險估計數據儀表板",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
